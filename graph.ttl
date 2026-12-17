@@ -1,0 +1,303 @@
+@prefix ex: <http://example.org/football/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://www.wikidata.org/entity/Q107365> rdfs:label "Manuel Neuer" ;
+    ex:playsFor "FC Bayern München" ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q108111889> rdfs:label "Gavi" ;
+    ex:playsFor "FC Barcelona" ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q113472432> rdfs:label "Carlos Baleba" ;
+    ex:playsFor "Manchester United F.C." ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q114870703> rdfs:label "Mateus Fernandes" ;
+    ex:playsFor "Tottenham Hotspur F.C." ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q122971833> rdfs:label "Ayyoub Bouaddi" ;
+    ex:playsFor "Manchester City F.C." ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q133698867> rdfs:label "Yan Diomande" ;
+    ex:playsFor "Real Madrid C.F." ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q133903> rdfs:label "Virgil van Dijk" ;
+    ex:playsFor "Liverpool F.C." ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q13865408> rdfs:label "Joshua Kimmich" ;
+    ex:playsFor "FC Bayern München" ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q15396247> rdfs:label "José Luis Gayà" ;
+    ex:playsFor "Valencia CF" ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q15521306> rdfs:label "Bernardo Silva" ;
+    ex:playsFor "Real Madrid C.F." ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q16902219> rdfs:label "Martin Ødegaard" ;
+    ex:playsFor "Arsenal F.C." ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q17274709> rdfs:label "Mike Maignan" ;
+    ex:playsFor "A.C. Milan" ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q18224850> rdfs:label "Guido Rodríguez" ;
+    ex:playsFor "Valencia CF" ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q18608497> rdfs:label "Iñaki Williams" ;
+    ex:playsFor "Real Sociedad" ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q19509544> rdfs:label "Federico Valverde" ;
+    ex:playsFor "Real Madrid C.F." ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q19665907> rdfs:label "David Raya" ;
+    ex:playsFor "West Ham United F.C." ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q19898898> rdfs:label "Frenkie de Jong" ;
+    ex:playsFor "FC Barcelona" ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q20016464> rdfs:label "Isaac Palazón Camacho" ;
+    ex:playsFor "Getafe CF" ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q20090225> rdfs:label "Nicolò Barella" ;
+    ex:playsFor "Inter Milan" ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q2025900> rdfs:label "John Stones" ;
+    ex:playsFor "Inter Milan" ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q20492591> rdfs:label "Alejandro Remiro" ;
+    ex:playsFor "Valencia CF" ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q2058682> rdfs:label "Jan Oblak" ;
+    ex:playsFor "Club Atlético de Madrid" ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q2070240> rdfs:label "Florian Lejeune" ;
+    ex:playsFor "Real Madrid C.F." ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q20723878> rdfs:label "Dayot Upamecano" ;
+    ex:playsFor "RB Leipzig" ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q20830808> rdfs:label "Gianluigi Donnarumma" ;
+    ex:playsFor "Manchester City F.C." ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q20994118> rdfs:label "Rodri" ;
+    ex:playsFor "FC Barcelona" ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q21130285> rdfs:label "Marcos Llorente" ;
+    ex:playsFor "FC Barcelona" ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q21195147> rdfs:label "Mikel Oyarzabal" ;
+    ex:playsFor "Athletic Club" ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q21484126> rdfs:label "Lautaro Martínez" ;
+    ex:playsFor "Inter Milan" ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q21621168> rdfs:label "Rúben Dias" ;
+    ex:playsFor "Manchester City F.C." ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q22082505> rdfs:label "Marc Cucurella" ;
+    ex:playsFor "Real Madrid C.F." ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q23540953> rdfs:label "Alphonso Davies" ;
+    ex:playsFor "VfB Stuttgart" ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q23907908> rdfs:label "Igor Zubeldia" ;
+    ex:playsFor "Real Betis Balompié" ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q23908113> rdfs:label "Unai Simón" ;
+    ex:playsFor "CA Osasuna" ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q26380> rdfs:label "Iago Aspas" ;
+    ex:playsFor "Villarreal CF" ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q26897360> rdfs:label "Mouctar Diakhaby" ;
+    ex:playsFor "Valencia CF" ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q27569376> rdfs:label "Trent Alexander-Arnold" ;
+    ex:playsFor "Real Madrid C.F." ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q276091> rdfs:label "Koke" ;
+    ex:playsFor "Club Atlético de Madrid" ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q27839155> rdfs:label "Ben White" ;
+    ex:playsFor "Fulham F.C." ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q28531111> rdfs:label "Luis Díaz" ;
+    ex:playsFor "FC Bayern München" ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q28561068> rdfs:label "Alessandro Bastoni" ;
+    ex:playsFor "Inter Milan" ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q28973866> rdfs:label "Vinícius Júnior" ;
+    ex:playsFor "Real Madrid C.F." ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q29950055> rdfs:label "Éder Militão" ;
+    ex:playsFor "Real Madrid C.F." ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q30007142> rdfs:label "Declan Rice" ;
+    ex:playsFor "Chelsea F.C." ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q30134278> rdfs:label "Dominik Szoboszlai" ;
+    ex:playsFor "Brighton & Hove Albion F.C." ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q30301454> rdfs:label "Ibrahima Konaté" ;
+    ex:playsFor "Real Madrid C.F." ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q30729096> rdfs:label "Phil Foden" ;
+    ex:playsFor "Manchester City F.C." ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q310625> rdfs:label "Marc Bartra" ;
+    ex:playsFor "Sevilla FC" ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q33297140> rdfs:label "Alexis Mac Allister" ;
+    ex:playsFor "Manchester City F.C." ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q3467456> rdfs:label "Djené" ;
+    ex:playsFor "Rayo Vallecano" ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q357984> rdfs:label "Kevin De Bruyne" ;
+    ex:playsFor "SSC Napoli" ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q372451> rdfs:label "Sávio" ;
+    ex:playsFor "Tottenham Hotspur F.C." ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q376902> rdfs:label "Dimitri Foulquier" ;
+    ex:playsFor "Valencia CF" ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q39076401> rdfs:label "Reece James" ;
+    ex:playsFor "Tottenham Hotspur F.C." ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q43402334> rdfs:label "Sandro Tonali" ;
+    ex:playsFor "Tottenham Hotspur F.C." ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q44080929> rdfs:label "Pedro Porro" ;
+    ex:playsFor "Valencia CF" ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q45179405> rdfs:label "Anthony Gordon" ;
+    ex:playsFor "FC Barcelona" ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q483837> rdfs:label "Luka Modrić" ;
+    ex:playsFor "A.C. Milan" ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q4979316> rdfs:label "Bruno Fernandes" ;
+    ex:playsFor "Manchester United F.C." ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q52990659> rdfs:label "Antoine Semenyo" ;
+    ex:playsFor "Manchester City F.C." ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q5550103> rdfs:label "Gerard Moreno" ;
+    ex:playsFor "Villarreal CF" ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q56257870> rdfs:label "Ryan Gravenberch" ;
+    ex:playsFor "Manchester United F.C." ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q56424307> rdfs:label "Karim Adeyemi" ;
+    ex:playsFor "FC Barcelona" ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q56868118> rdfs:label "William Saliba" ;
+    ex:playsFor "Tottenham Hotspur F.C." ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q58323172> rdfs:label "Bruno Guimarães" ;
+    ex:playsFor "Arsenal F.C." ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q59306386> rdfs:label "Bukayo Saka" ;
+    ex:playsFor "Arsenal F.C." ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q59490> rdfs:label "Serge Gnabry" ;
+    ex:playsFor "Borussia Dortmund" ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q59655998> rdfs:label "Randal Kolo Muani" ;
+    ex:playsFor "Juventus F.C." ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q59914139> rdfs:label "Dejan Kulusevski" ;
+    ex:playsFor "Newcastle United F.C." ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q60621615> rdfs:label "Gonçalo Ramos" ;
+    ex:playsFor "A.C. Milan" ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q66606355> rdfs:label "Pedri" ;
+    ex:playsFor "FC Barcelona" ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q73360> rdfs:label "Thibaut Courtois" ;
+    ex:playsFor "Real Madrid C.F." ;
+    ex:type "aligned" .
+
+<http://www.wikidata.org/entity/Q73400656> rdfs:label "Joško Gvardiol" ;
+    ex:playsFor "Arsenal F.C." ;
+    ex:type "artificial" .
+
+<http://www.wikidata.org/entity/Q94699949> rdfs:label "Florian Wirtz" ;
+    ex:playsFor "Liverpool F.C." ;
+    ex:type "temporal" .
+
+<http://www.wikidata.org/entity/Q96105248> rdfs:label "Enzo Fernández" ;
+    ex:playsFor "Manchester City F.C." ;
+    ex:type "temporal" .
+

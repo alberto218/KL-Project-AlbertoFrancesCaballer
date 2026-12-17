@@ -1,0 +1,527 @@
+[
+  {
+    "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q94699949",
+    "player": "Florian Wirtz",
+    "mem": "Bayer 04 Leverkusen",
+    "ctx": "Liverpool F.C."
+  },
+  {
+     "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q20830808",
+    "player": "Gianluigi Donnarumma",
+    "mem": "Paris Saint-Germain F.C.",
+    "ctx": "Manchester City F.C."
+  },
+  {
+    "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q357984",
+    "player": "Kevin De Bruyne",
+    "mem": "Manchester City F.C.",
+    "ctx": "SSC Napoli"
+  },
+  {
+    "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q96105248",
+    "player": "Enzo Fernández",
+    "mem": "Chelsea F.C.",
+    "ctx": "Manchester City F.C."
+  },
+  {
+    "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q18224850",
+    "player": "Guido Rodríguez",
+    "mem": "West Ham United F.C.",
+    "ctx": "Valencia CF"
+  },
+  {
+    "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q27569376",
+    "player": "Trent Alexander-Arnold",
+    "mem": "Liverpool F.C.",
+    "ctx": "Real Madrid C.F."
+  },
+  {
+    "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q28531111",
+    "player": "Luis Díaz",
+    "mem": "Liverpool F.C.",
+    "ctx": "FC Bayern München"
+  },
+  {
+    "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q45179405",
+    "player": "Anthony Gordon",
+    "mem": "Newcastle United F.C.",
+    "ctx": "FC Barcelona"
+  },
+  {
+    "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q15521306",
+    "player": "Bernardo Silva",
+    "mem": "Manchester City F.C.",
+    "ctx": "Real Madrid C.F."
+  },
+  {
+    "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q22082505",
+    "player": "Marc Cucurella",
+    "mem": "Chelsea F.C.",
+    "ctx": "Real Madrid C.F."
+  },
+  {
+     "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q20994118",
+    "player": "Rodri",
+    "mem": "Manchester City F.C.",
+    "ctx": "FC Barcelona"
+  },
+  {
+     "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q30301454",
+    "player": "Ibrahima Konaté",
+    "mem": "Liverpool F.C.",
+    "ctx": "Real Madrid C.F."
+  },
+  {
+    "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q43402334",
+    "player": "Sandro Tonali",
+    "mem": "Newcastle United F.C.",
+    "ctx": "Tottenham Hotspur F.C."
+  },
+  {
+    "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q58323172",
+    "player": "Bruno Guimarães",
+    "mem": "Newcastle United F.C.",
+    "ctx": "Arsenal F.C."
+  },
+  {
+    "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q56424307",
+    "player": "Karim Adeyemi",
+    "mem": "Borussia Dortmund",
+    "ctx": "FC Barcelona"
+  },
+  {
+     "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q60621615",
+    "player": "Gonçalo Ramos",
+    "mem": "Paris Saint-Germain F.C.",
+    "ctx": "A.C. Milan"
+  },
+  {
+    "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q59655998",
+    "player": "Randal Kolo Muani",
+    "mem": "Paris Saint-Germain F.C.",
+    "ctx": "Juventus F.C."
+  },
+  {
+    "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q2025900",
+    "player": "John Stones",
+    "mem": "Manchester City F.C.",
+    "ctx": "Inter Milan"
+  },
+  {
+     "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q133698867",
+    "player": "Yan Diomande",
+    "mem": "RB Leipzig",
+    "ctx": "Real Madrid C.F."
+  },
+  {
+     "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q114870703",
+    "player": "Mateus Fernandes",
+    "mem": "West Ham United F.C.",
+    "ctx": "Tottenham Hotspur F.C."
+  },
+  {
+     "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q372451",
+    "player": "Sávio",
+    "mem": "Manchester City F.C.",
+    "ctx": "Tottenham Hotspur F.C."
+  },
+  {
+    "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q122971833",
+    "player": "Ayyoub Bouaddi",
+    "mem": "LOSC Lille",
+    "ctx": "Manchester City F.C."
+  },
+  {
+     "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q113472432",
+    "player": "Carlos Baleba",
+    "mem": "Brighton & Hove Albion F.C.",
+    "ctx": "Manchester United F.C."
+  },
+  {
+     "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q52990659",
+    "player": "Antoine Semenyo",
+    "mem": "AFC Bournemouth",
+    "ctx": "Manchester City F.C."
+  },
+  {
+     "type": "temporal",
+    "uri": "http://www.wikidata.org/entity/Q483837",
+    "player": "Luka Modrić",
+    "mem": "Real Madrid C.F.",
+    "ctx": "A.C. Milan"
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q59306386",
+    "player": "Bukayo Saka",
+    "mem": "Arsenal F.C.",
+    "ctx": "Arsenal F.C."
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q30729096",
+    "player": "Phil Foden",
+    "mem": "Manchester City F.C.",
+    "ctx": "Manchester City F.C."
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q21621168",
+    "player": "Rúben Dias",
+    "mem": "Manchester City F.C.",
+    "ctx": "Manchester City F.C."
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q13865408",
+    "player": "Joshua Kimmich",
+    "mem": "FC Bayern München",
+    "ctx": "FC Bayern München"
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q28973866",
+    "player": "Vinícius Júnior",
+    "mem": "Real Madrid C.F.",
+    "ctx": "Real Madrid C.F."
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q29950055",
+    "player": "Éder Militão",
+    "mem": "Real Madrid C.F.",
+    "ctx": "Real Madrid C.F."
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q19509544",
+    "player": "Federico Valverde",
+    "mem": "Real Madrid C.F.",
+    "ctx": "Real Madrid C.F."
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q73360",
+    "player": "Thibaut Courtois",
+    "mem": "Real Madrid C.F.",
+    "ctx": "Real Madrid C.F."
+  },
+  {
+     "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q276091",
+    "player": "Koke",
+    "mem": "Club Atlético de Madrid",
+    "ctx": "Club Atlético de Madrid"
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q2058682",
+    "player": "Jan Oblak",
+    "mem": "Club Atlético de Madrid",
+    "ctx": "Club Atlético de Madrid"
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q66606355",
+    "player": "Pedri",
+    "mem": "FC Barcelona",
+    "ctx": "FC Barcelona"
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q108111889",
+    "player": "Gavi",
+    "mem": "FC Barcelona",
+    "ctx": "FC Barcelona"
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q19898898",
+    "player": "Frenkie de Jong",
+    "mem": "FC Barcelona",
+    "ctx": "FC Barcelona"
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q16902219",
+    "player": "Martin Ødegaard",
+    "mem": "Arsenal F.C.",
+    "ctx": "Arsenal F.C."
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q5550103",
+    "player": "Gerard Moreno",
+    "mem": "Villarreal CF",
+    "ctx": "Villarreal CF"
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q4979316",
+    "player": "Bruno Fernandes",
+    "mem": "Manchester United F.C.",
+    "ctx": "Manchester United F.C."
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q21484126",
+    "player": "Lautaro Martínez",
+    "mem": "Inter Milan",
+    "ctx": "Inter Milan"
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q20090225",
+    "player": "Nicolò Barella",
+    "mem": "Inter Milan",
+    "ctx": "Inter Milan"
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q133903",
+    "player": "Virgil van Dijk",
+    "mem": "Liverpool F.C.",
+    "ctx": "Liverpool F.C."
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q107365",
+    "player": "Manuel Neuer",
+    "mem": "FC Bayern München",
+    "ctx": "FC Bayern München"
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q28561068",
+    "player": "Alessandro Bastoni",
+    "mem": "Inter Milan",
+    "ctx": "Inter Milan"
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q15396247",
+    "player": "José Luis Gayà",
+    "mem": "Valencia CF",
+    "ctx": "Valencia CF"
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q26897360",
+    "player": "Mouctar Diakhaby",
+    "mem": "Valencia CF",
+    "ctx": "Valencia CF"
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q376902",
+    "player": "Dimitri Foulquier",
+    "mem": "Valencia CF",
+    "ctx": "Valencia CF"
+  },
+  {
+    "type": "aligned",
+    "uri": "http://www.wikidata.org/entity/Q17274709",
+    "player": "Mike Maignan",
+    "mem": "A.C. Milan",
+    "ctx": "A.C. Milan"
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q56868118",
+    "player": "William Saliba",
+    "mem": "Arsenal F.C.",
+    "ctx": "Tottenham Hotspur F.C."
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q30007142",
+    "player": "Declan Rice",
+    "mem": "Arsenal F.C.",
+    "ctx": "Chelsea F.C."
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q19665907",
+    "player": "David Raya",
+    "mem": "Arsenal F.C.",
+    "ctx": "West Ham United F.C."
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q27839155",
+    "player": "Ben White",
+    "mem": "Arsenal F.C.",
+    "ctx": "Fulham F.C."
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q33297140",
+    "player": "Alexis Mac Allister",
+    "mem": "Liverpool F.C.",
+    "ctx": "Manchester City F.C."
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q30134278",
+    "player": "Dominik Szoboszlai",
+    "mem": "Liverpool F.C.",
+    "ctx": "Brighton & Hove Albion F.C."
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q56257870",
+    "player": "Ryan Gravenberch",
+    "mem": "Liverpool F.C.",
+    "ctx": "Manchester United F.C."
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q73400656",
+    "player": "Joško Gvardiol",
+    "mem": "Manchester City F.C.",
+    "ctx": "Arsenal F.C."
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q59914139",
+    "player": "Dejan Kulusevski",
+    "mem": "Tottenham Hotspur F.C.",
+    "ctx": "Newcastle United F.C."
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q44080929",
+    "player": "Pedro Porro",
+    "mem": "Tottenham Hotspur F.C.",
+    "ctx": "Valencia CF"
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q39076401",
+    "player": "Reece James",
+    "mem": "Chelsea F.C.",
+    "ctx": "Tottenham Hotspur F.C."
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q59490",
+    "player": "Serge Gnabry",
+    "mem": "FC Bayern München",
+    "ctx": "Borussia Dortmund"
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q20723878",
+    "player": "Dayot Upamecano",
+    "mem": "FC Bayern München",
+    "ctx": "RB Leipzig"
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q23540953",
+    "player": "Alphonso Davies",
+    "mem": "FC Bayern München",
+    "ctx": "VfB Stuttgart"
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q18608497",
+    "player": "Iñaki Williams",
+    "mem": "Athletic Club",
+    "ctx": "Real Sociedad"
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q23908113",
+    "player": "Unai Simón",
+    "mem": "Athletic Club",
+    "ctx": "CA Osasuna"
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q21130285",
+    "player": "Marcos Llorente",
+    "mem": "Club Atlético de Madrid",
+    "ctx": "FC Barcelona"
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q26380",
+    "player": "Iago Aspas",
+    "mem": "RC Celta de Vigo",
+    "ctx": "Villarreal CF"
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q21195147",
+    "player": "Mikel Oyarzabal",
+    "mem": "Real Sociedad",
+    "ctx": "Athletic Club"
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q3467456",
+    "player": "Djené",
+    "mem": "Getafe CF",
+    "ctx": "Rayo Vallecano"
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q20016464",
+    "player": "Isaac Palazón Camacho",
+    "mem": "Rayo Vallecano",
+    "ctx": "Getafe CF"
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q20492591",
+    "player": "Alejandro Remiro",
+    "mem": "Real Sociedad",
+    "ctx": "Valencia CF"
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q23907908",
+    "player": "Igor Zubeldia",
+    "mem": "Real Sociedad",
+    "ctx": "Real Betis Balompié"
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q310625",
+    "player": "Marc Bartra",
+    "mem": "Real Betis Balompié",
+    "ctx": "Sevilla FC"
+  },
+  {
+    "type": "artificial",
+    "uri": "http://www.wikidata.org/entity/Q2070240",
+    "player": "Florian Lejeune",
+    "mem": "Rayo Vallecano",
+    "ctx": "Real Madrid C.F."
+  }
+]
